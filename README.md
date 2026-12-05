@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ex05 Image Carousel
 
 ## Date:
@@ -502,3 +503,6 @@ code {
 ## RESULT
 
 Thus, the program for creating an Image Carousel using React Hooks was executed successfully. The application displays images with navigation controls and responsive styling.
+=======
+# Ex.05-Image-Carousel-in-React-using-hooks
+>>>>>>> 99896473c8fe32ba06d105fe9e18f2424882f107
